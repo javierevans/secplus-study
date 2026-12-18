@@ -1,6 +1,3 @@
-# secplus-study
-
-CompTIA Security+ SY0-701 study log: notes, labs and teach-backs
 # CompTIA Security+ (SY0-701) study log
 
 Notes, hands-on labs and teach-backs for CompTIA Security+, built alongside my [home SOC lab](https://github.com/javierevans/home-soc-lab).
