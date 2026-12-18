@@ -1,0 +1,17 @@
+# Obsidian personal state (changes constantly, means nothing to readers)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Never public
+private/
+*.pdf
+*.epub
+.env
