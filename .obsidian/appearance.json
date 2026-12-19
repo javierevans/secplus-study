@@ -1,1 +1,5 @@
-{}
+{
+  "showRibbon": true,
+  "cssTheme": "Retroma",
+  "accentColor": "#ff7ae7"
+}

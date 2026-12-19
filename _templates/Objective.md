@@ -1,37 +1,30 @@
 ---
 objective:
-title: {{title}}
+title:
+  "{ title }":
 domain:
 status: in-progress
-started: {{date}}
-reviewed:
-confidence: 1/5
+started:
+  "{ date }":
+---
+---
+objective: 
+status: in-progress
+date: {{date}}
 ---
 
 # {{title}}
 
-## Key terms (spell out every acronym)
--
+## Notes
+- 
 
-## Learn (in my own words)
--
+## Lab summary
+What I did and what happened. Full write-up: (link once it's done)
+- 
 
-Source: Professor Messer SY0-701 video "..."
-
-## Lab
-One-line summary of what I did hands-on.
-Full write-up: [lab-x.x-name](../labs/lab-x.x-name/README.md)
-
-## Teach it back
-(Paste from the study hub's "Copy for my notes" button, then tidy.)
-
-## Where this shows up in real work
-- SOC (Security Operations Center):
-- Pentest:
-
-## Mistakes I made
-- Topic I missed, in my own words. No copied questions.
+## Review
+What I got wrong or mixed up, and the right way to think about it.
+- 
 
 ## Links
-- Related objectives:
-- Home lab:
+- 
